@@ -1,4 +1,4 @@
-﻿import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { motion, useScroll, useMotionValueEvent, AnimatePresence } from 'motion/react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { FiMenu, FiX } from 'react-icons/fi';

@@ -1,4 +1,4 @@
-﻿import { useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { useScroll, useMotionValueEvent } from 'motion/react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { getWhatsAppLink } from '../../data/landingData';
