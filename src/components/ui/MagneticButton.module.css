@@ -1,0 +1,95 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.95rem 1.7rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  transition:
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+  user-select: none;
+}
+
+.whatsapp {
+  background: linear-gradient(
+    135deg,
+    var(--color-whatsapp-500) 0%,
+    var(--color-whatsapp-600) 100%
+  );
+  color: var(--color-white);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+  box-shadow: var(--shadow-whatsapp-btn);
+}
+
+.whatsapp:hover {
+  box-shadow:
+    0 12px 34px rgba(37, 211, 102, 0.44),
+    0 0 0 1px var(--color-whatsapp-400);
+}
+
+.primary {
+  background: linear-gradient(135deg, var(--color-cyan-500) 0%, var(--color-cyan-400) 100%);
+  color: var(--color-navy-950);
+  box-shadow: var(--shadow-cyan-btn);
+}
+
+.primary:hover {
+  box-shadow:
+    0 12px 34px rgba(0, 212, 255, 0.4),
+    0 0 0 1px var(--color-cyan-300);
+}
+
+.secondary {
+  background: rgba(21, 26, 38, 0.88);
+  color: var(--color-white);
+  border: 1px solid var(--border-medium);
+}
+
+.secondary:hover {
+  border-color: rgba(255, 255, 255, 0.34);
+  background: var(--color-navy-700);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.sheen {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.32) 50%,
+    transparent 80%
+  );
+  transform: translateX(-130%);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.button:hover .sheen {
+  transform: translateX(130%);
+}
+
+@media (max-width: 520px) {
+  .button {
+    width: 100%;
+    padding: 0.9rem 1.3rem;
+    font-size: 0.94rem;
+  }
+}

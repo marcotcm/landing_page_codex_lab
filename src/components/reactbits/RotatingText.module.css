@@ -1,0 +1,55 @@
+.rotate {
+  display: inline-flex;
+  flex-wrap: wrap;
+  white-space: pre-wrap;
+  position: relative;
+  vertical-align: bottom;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.word {
+  display: inline-flex;
+}
+
+.element {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.space {
+  white-space: pre;
+}
+
+.highlight {
+  box-sizing: content-box;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 0.04em 0.28em 0.08em;
+  border-radius: 0.22em;
+  background: linear-gradient(
+    120deg,
+    rgba(0, 212, 255, 0.16) 0%,
+    rgba(139, 92, 246, 0.18) 100%
+  );
+  border: 1px solid rgba(0, 212, 255, 0.36);
+  color: var(--color-cyan-300);
+}
+
+.highlightContent {
+  display: inline-flex;
+  flex-shrink: 0;
+  white-space: pre;
+}

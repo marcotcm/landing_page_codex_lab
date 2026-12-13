@@ -1,0 +1,15 @@
+.starBorder {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--sb-radius, 30px);
+}
+
+.light {
+  position: absolute;
+  top: -24px;
+  left: -24px;
+  z-index: 2;
+  width: calc(100% + 48px);
+  height: calc(100% + 48px);
+  pointer-events: none;
+}

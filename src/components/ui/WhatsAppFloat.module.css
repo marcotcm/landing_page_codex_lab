@@ -1,0 +1,63 @@
+.floatBtn {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: var(--z-float);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.3rem;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    135deg,
+    var(--color-whatsapp-500),
+    var(--color-whatsapp-600)
+  );
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.38);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(0, 20px, 0) scale(0.92);
+  will-change: transform, opacity;
+  transition:
+    opacity 0.28s ease,
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.visible:hover {
+  transform: translate3d(0, -3px, 0) scale(1.03);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.5);
+}
+
+.icon {
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .floatBtn {
+    right: 1rem;
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .icon {
+    font-size: 1.5rem;
+  }
+
+  .label {
+    display: none;
+  }
+}

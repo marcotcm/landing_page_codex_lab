@@ -1,0 +1,91 @@
+.section {
+  position: relative;
+  padding: clamp(3.5rem, 7vw, 6rem) 0 var(--section-py);
+  background: var(--color-navy-900);
+}
+
+.motionWrap {
+  will-change: transform;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  padding: clamp(2.5rem, 6vw, 4.8rem) clamp(1.5rem, 5vw, 4rem);
+  background: linear-gradient(145deg, #161b26 0%, #0c0f16 100%);
+  border: 1px solid var(--border-medium);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.35rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.glow {
+  position: absolute;
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 580px;
+  height: 320px;
+  background: radial-gradient(
+    circle,
+    rgba(37, 211, 102, 0.14) 0%,
+    rgba(0, 212, 255, 0.08) 42%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.title {
+  font-size: clamp(1.85rem, 3.8vw, 3rem);
+  max-width: 24ch;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.text {
+  color: var(--color-ice-200);
+  font-size: clamp(1rem, 1.45vw, 1.12rem);
+  max-width: 58ch;
+  line-height: 1.68;
+  position: relative;
+  z-index: 1;
+}
+
+.ctaWrap {
+  margin-top: 0.45rem;
+  position: relative;
+  z-index: 1;
+}
+
+.waIcon {
+  font-size: 1.25rem;
+}
+
+.micro {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--color-ice-300);
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 600px) {
+  .card {
+    border-radius: var(--radius-lg);
+    padding: 2.2rem 1.25rem;
+    gap: 1.1rem;
+  }
+
+  .ctaWrap {
+    width: 100%;
+  }
+
+  .micro {
+    font-size: 0.72rem;
+  }
+}

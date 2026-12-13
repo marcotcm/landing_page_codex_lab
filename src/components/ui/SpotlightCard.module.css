@@ -1,0 +1,41 @@
+.card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover {
+  border-color: var(--card-accent-border, var(--border-medium));
+  transform: translate3d(0, -4px, 0);
+}
+
+/* Pre-painted GPU-translated radial orb: respects per-card accent token */
+.glow {
+  position: absolute;
+  top: -190px;
+  left: -190px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity 0.25s ease;
+  background: radial-gradient(
+    circle,
+    var(--card-accent-glow, rgba(0, 212, 255, 0.14)) 0%,
+    transparent 68%
+  );
+  z-index: 0;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+}

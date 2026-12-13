@@ -1,0 +1,263 @@
+.section {
+  position: relative;
+  padding: var(--section-py) 0;
+  background: var(--surface-bg);
+}
+
+.header {
+  max-width: 740px;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.title {
+  font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+}
+
+.subtitle {
+  color: var(--color-ice-300);
+  font-size: 1.04rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.cardOuter,
+.card {
+  height: 100%;
+}
+
+.cardInner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.previewGlare {
+  height: auto;
+  flex-shrink: 0;
+}
+
+.photoPreview {
+  position: relative;
+  height: 205px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.previewImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover .previewImg {
+  transform: scale(1.06);
+}
+
+.previewOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 45%,
+    rgba(8, 10, 15, 0.45) 100%
+  );
+}
+
+.uiPreview {
+  height: 205px;
+  padding: 1.15rem;
+  background: linear-gradient(160deg, #0d1017 0%, #161b28 100%);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.uiHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--color-cyan-400);
+}
+
+.uiIcon {
+  font-size: 0.95rem;
+}
+
+.uiRows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.uiRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.76rem;
+  color: var(--color-ice-100);
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  background: #131823;
+  border: 1px solid var(--border-subtle);
+}
+
+.uiRow > span:first-child {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.uiBadgeOk,
+.uiBadgeWarn,
+.uiBadgeCyan {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 0.16rem 0.45rem;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.uiBadgeOk {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}
+
+.uiBadgeWarn {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+}
+
+.uiBadgeCyan {
+  background: var(--color-cyan-glow);
+  color: var(--color-cyan-300);
+}
+
+.uiMono {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--color-cyan-300);
+  white-space: nowrap;
+}
+
+.cardContent {
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  flex: 1;
+}
+
+.sector {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--color-amber-400);
+}
+
+.cardTitle {
+  font-size: 1.24rem;
+  line-height: 1.25;
+}
+
+.cardDesc {
+  color: var(--color-ice-200);
+  font-size: 0.93rem;
+  line-height: 1.62;
+  flex: 1;
+}
+
+.metrics {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.metrics li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  color: var(--color-ice-100);
+}
+
+.checkIcon {
+  color: var(--color-success-light);
+  flex-shrink: 0;
+}
+
+.caseCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-whatsapp-soft);
+  border: 1px solid var(--color-whatsapp-border);
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-whatsapp-400);
+  margin-top: 0.25rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.caseCta:hover {
+  background: var(--color-whatsapp-500);
+  color: var(--color-white);
+  transform: translate3d(0, -2px, 0);
+}
+
+.arrow {
+  font-size: 1rem;
+}
+
+@media (max-width: 1080px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .header {
+    margin-bottom: 2.1rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+
+  .cardContent {
+    padding: 1.35rem;
+  }
+
+  .caseCta {
+    width: 100%;
+    justify-content: center;
+    padding: 0.72rem 1rem;
+  }
+}

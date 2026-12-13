@@ -1,0 +1,35 @@
+.shinyText {
+  color: rgba(243, 245, 249, 0.76);
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 38%,
+    rgba(255, 255, 255, 0.96) 50%,
+    rgba(56, 224, 255, 0.85) 54%,
+    rgba(255, 255, 255, 0) 64%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  display: inline-block;
+  animation: rbShine var(--shine-duration, 3.2s) linear infinite;
+}
+
+.disabled {
+  animation: none;
+}
+
+@keyframes rbShine {
+  0% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -120% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shinyText {
+    animation: none;
+    color: var(--color-ice-100);
+  }
+}

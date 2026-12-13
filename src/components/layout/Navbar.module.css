@@ -1,0 +1,243 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-nav);
+  padding: 0.82rem 0;
+}
+
+.headerBg {
+  position: absolute;
+  inset: 0;
+  background: var(--surface-glass);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+  opacity: 0;
+  will-change: opacity;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+.scrolled .headerBg {
+  opacity: 1;
+}
+
+.inner {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.68rem;
+  min-width: 0;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--border-medium);
+  flex-shrink: 0;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  color: var(--color-white);
+  white-space: nowrap;
+}
+
+.brandSub {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--color-ice-300);
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  border-radius: var(--radius-pill);
+  background: rgba(18, 23, 34, 0.86);
+  border: 1px solid var(--border-subtle);
+}
+
+.navLink {
+  position: relative;
+  padding: 0.44rem 0.82rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--color-ice-300);
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--color-white);
+}
+
+.active {
+  color: var(--color-white);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--border-medium);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.62rem 1.1rem;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    135deg,
+    var(--color-whatsapp-500),
+    var(--color-whatsapp-600)
+  );
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta:hover {
+  transform: translate3d(0, -2px, 0);
+  box-shadow: 0 10px 26px rgba(37, 211, 102, 0.42);
+}
+
+.mobileWaQuick {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--color-whatsapp-500),
+    var(--color-whatsapp-600)
+  );
+  color: var(--color-white);
+  font-size: 1.22rem;
+  place-items: center;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.28);
+}
+
+.menuBtn {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--color-navy-800);
+  border: 1px solid var(--border-medium);
+  color: var(--color-white);
+  font-size: 1.35rem;
+  place-items: center;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 7, 11, 0.6);
+  z-index: 1;
+}
+
+.mobileDrawer {
+  position: relative;
+  z-index: 3;
+  margin: 0.75rem var(--container-pad) 0;
+  padding: 1rem;
+  max-height: calc(100svh - 5.2rem);
+  overflow-y: auto;
+  border-radius: var(--radius-lg);
+  background: var(--color-navy-900);
+  border: 1px solid var(--border-medium);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.mobileLink {
+  padding: 0.8rem 0.95rem;
+  border-radius: var(--radius-sm);
+  color: var(--color-ice-200);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.mobileActive {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--color-white);
+}
+
+.mobileCta {
+  margin-top: 0.45rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.9rem;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(
+    135deg,
+    var(--color-whatsapp-500),
+    var(--color-whatsapp-600)
+  );
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+@media (max-width: 1060px) {
+  .nav,
+  .cta {
+    display: none;
+  }
+
+  .mobileWaQuick,
+  .menuBtn {
+    display: grid;
+  }
+}
+
+@media (max-width: 380px) {
+  .brandSub {
+    display: none;
+  }
+
+  .brandName {
+    font-size: 0.94rem;
+  }
+}

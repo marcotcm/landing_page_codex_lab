@@ -1,0 +1,131 @@
+/* ==========================================================================
+   Codex Lab — Global Design Tokens & Color Palette
+   Base: Neutral Obsidian/Charcoal Dark + Codex Cyan (#00D4FF)
+   Complementary Accents: WhatsApp Green, Violet, Warm Amber, Emerald, Rose
+   ========================================================================== */
+
+:root {
+  /* Neutral Obsidian / Charcoal Dark Scale (Less blue, higher contrast & depth) */
+  --color-navy-950: #080a0f;
+  --color-navy-900: #0d1017;
+  --color-navy-850: #111520;
+  --color-navy-800: #151a26;
+  --color-navy-700: #1c2333;
+  --color-navy-600: #273147;
+  --color-navy-500: #36435e;
+
+  /* Brand Cyan (From Codex Lab Logo — reserved for brand accents & tech highlights) */
+  --color-cyan-300: #7be9ff;
+  --color-cyan-400: #38e0ff;
+  --color-cyan-500: #00d4ff;
+  --color-cyan-600: #00a8cc;
+  --color-cyan-700: #007d99;
+  --color-cyan-glow-soft: rgba(0, 212, 255, 0.09);
+  --color-cyan-glow: rgba(0, 212, 255, 0.18);
+  --color-cyan-glow-strong: rgba(0, 212, 255, 0.34);
+
+  /* Official WhatsApp Green Scale */
+  --color-whatsapp-400: #3ee37b;
+  --color-whatsapp-500: #25d366;
+  --color-whatsapp-600: #1aa34a;
+  --color-whatsapp-soft: rgba(37, 211, 102, 0.13);
+  --color-whatsapp-border: rgba(37, 211, 102, 0.42);
+  --color-whatsapp-glow: rgba(37, 211, 102, 0.32);
+
+  /* Complementary Accent: Indigo / Violet (Matches dashboard charts & IA) */
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #8b5cf6;
+  --color-violet-soft: rgba(139, 92, 246, 0.13);
+  --color-violet-border: rgba(167, 139, 250, 0.36);
+
+  /* Complementary Accent: Warm Amber / Gold (Offline alerts, Gratis tags, local contrast) */
+  --color-amber-400: #fbbf24;
+  --color-amber-500: #f59e0b;
+  --color-amber-soft: rgba(245, 158, 11, 0.13);
+  --color-amber-border: rgba(251, 191, 36, 0.36);
+
+  /* Neutral Crisp Typography Scale (Clean slate/white, no heavy blue cast) */
+  --color-white: #ffffff;
+  --color-ice-100: #f3f5f9;
+  --color-ice-200: #cbd5e1;
+  --color-ice-300: #94a3b8;
+  --color-ice-400: #64748b;
+  --color-ice-500: #475569;
+
+  /* Semantic Accents */
+  --color-success: #10b981;
+  --color-success-light: #34d399;
+  --color-success-soft: rgba(16, 185, 129, 0.14);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.14);
+  --color-danger: #fb7185;
+  --color-danger-soft: rgba(251, 113, 133, 0.13);
+
+  /* Surfaces & Lighter, Clearer Photo Overlays */
+  --surface-bg: var(--color-navy-950);
+  --surface-section: var(--color-navy-900);
+  --surface-card: #121722;
+  --surface-card-solid: var(--color-navy-800);
+  --surface-card-hover: #181f2e;
+  --surface-glass: rgba(10, 13, 20, 0.84);
+
+  /* Subtle warm-preserving vignette for photography (not opaque, not overly blue) */
+  --overlay-photo-navy: linear-gradient(
+    180deg,
+    rgba(8, 10, 15, 0.12) 0%,
+    rgba(8, 10, 15, 0.28) 55%,
+    rgba(8, 10, 15, 0.62) 100%
+  );
+
+  /* Directional Hero vignette: readable text on left, clearly visible workspace photo */
+  --overlay-hero-navy: linear-gradient(
+    100deg,
+    rgba(8, 10, 15, 0.84) 0%,
+    rgba(8, 10, 15, 0.56) 50%,
+    rgba(8, 10, 15, 0.36) 100%
+  ),
+  linear-gradient(
+    180deg,
+    rgba(8, 10, 15, 0.45) 0%,
+    rgba(8, 10, 15, 0.15) 45%,
+    rgba(8, 10, 15, 0.94) 100%
+  );
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.15);
+  --border-cyan: rgba(0, 212, 255, 0.34);
+  --border-cyan-strong: rgba(0, 212, 255, 0.65);
+
+  /* Shadows */
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 22px 52px rgba(0, 0, 0, 0.68);
+  --shadow-cyan: 0 0 24px rgba(0, 212, 255, 0.14);
+  --shadow-cyan-btn: 0 8px 24px rgba(0, 212, 255, 0.26);
+  --shadow-whatsapp-btn: 0 8px 26px rgba(37, 211, 102, 0.28);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1220px;
+  --container-pad: clamp(1.25rem, 4vw, 2.5rem);
+  --section-py: clamp(4.5rem, 9vw, 8rem);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-pill: 9999px;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-nav: 50;
+  --z-float: 60;
+  --z-progress: 80;
+}

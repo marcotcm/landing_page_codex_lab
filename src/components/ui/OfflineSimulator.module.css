@@ -1,0 +1,298 @@
+.panel {
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, #161b26 0%, #0d1017 100%);
+  border: 1px solid var(--border-medium);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--color-amber-400);
+  margin-bottom: 0.3rem;
+}
+
+.title {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.statusBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.online {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  border: 1px solid rgba(22, 224, 165, 0.4);
+}
+
+.offline {
+  background: var(--color-warning-soft);
+  color: var(--color-warning);
+  border: 1px solid rgba(255, 190, 79, 0.45);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.rateBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.rateLabel {
+  font-size: 0.75rem;
+  color: var(--color-ice-300);
+}
+
+.rateActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--color-navy-900);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.28rem 0.45rem;
+}
+
+.rateStep {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: var(--color-navy-700);
+  color: var(--color-white);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s ease;
+}
+
+.rateStep:hover {
+  background: var(--color-cyan-600);
+}
+
+.rateValue {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-cyan-300);
+  min-width: 72px;
+  text-align: center;
+}
+
+.addBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.05rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-cyan-500);
+  color: var(--color-navy-950);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.86rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.addBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 212, 255, 0.35);
+}
+
+.banner {
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(6, 11, 22, 0.72);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.bannerOk {
+  color: var(--color-ice-300);
+}
+
+.bannerWarn {
+  color: var(--color-warning);
+  font-weight: 500;
+}
+
+.bannerSync {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: #131823;
+  border: 1px solid var(--border-subtle);
+}
+
+.rowLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.invoice {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--color-cyan-400);
+}
+
+.client {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-white);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rowRight {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.amounts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.usd {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.bs {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: var(--color-ice-300);
+}
+
+.syncTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-pill);
+}
+
+.synced {
+  color: var(--color-success);
+  background: var(--color-success-soft);
+}
+
+.queued {
+  color: var(--color-warning);
+  background: var(--color-warning-soft);
+}
+
+@media (max-width: 520px) {
+  .panel {
+    padding: 1.15rem;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .statusBtn {
+    justify-content: center;
+    padding: 0.6rem 0.95rem;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .rateBox {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .addBtn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.78rem 1rem;
+  }
+
+  .row {
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+
+  .rowRight {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 0.45rem;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .amounts {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.55rem;
+  }
+}
